@@ -25,6 +25,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "build": "vite build examples/phase1 --outDir ../../dist --emptyOutDir",
     "demo:dev": "vite examples/phase1",
     "demo:build": "vite build examples/phase1 --outDir ../../dist/phase1-demo --emptyOutDir",
     "clean:lib": "node scripts/clean-lib.mjs",
